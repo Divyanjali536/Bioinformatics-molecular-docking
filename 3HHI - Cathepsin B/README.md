@@ -1,0 +1,61 @@
+# Project 03: Cathepsin B
+
+## Objective
+
+To identify potential lead compounds against Variant Surface Glycoprotein (PDB ID: 3HHI) of *Trypanosoma brucei* through comparative molecular docking.
+
+---
+
+## Protein Information
+
+**Protein Name:** Cathepsin B
+
+**PDB ID:** 3HHI
+
+---
+
+## Software Used
+
+- PyRx
+- AutoDock Vina
+- PyMOL
+- LigPlot+
+- Discovery Studio Visualizer
+- ChEMBL
+- PubChem
+- SwissADME
+
+---
+
+## Folder Contents
+
+| Folder/File | Description |
+|-------------|-------------|
+| Compounds | Ligands collected for docking |
+| Ligands | Prepared ligand structures |
+| PyRX | Molecular docking files |
+| PYMOL | Protein visualization images |
+| LIGPLUS | Protein–ligand interaction diagrams |
+| FINAL OUTPUT | Final docking results |
+| 3HHI PROTEIN.pdb | Protein structure |
+| 3HHI PYRX RESULT.xlsx | Binding affinity results |
+| 3HHI.txt | Project notes |
+
+---
+
+## Methodology
+
+1. Protein retrieval from the Protein Data Bank.
+2. Ligand retrieval from ChEMBL and PubChem.
+3. Protein preparation.
+4. Ligand preparation.
+5. Molecular docking using PyRx.
+6. Binding affinity analysis.
+7. Protein–ligand interaction analysis.
+8. Visualization using PyMOL and LigPlot+.
+
+---
+
+## Outcome
+
+The docking study identified potential lead compounds based on binding affinity and protein–ligand interactions for further investigation.
