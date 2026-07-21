@@ -1,4 +1,4 @@
-# Project 01: Trypanothione reductase
+# Project 02: Trypanothione reductase
 
 ## Objective
 
@@ -37,9 +37,9 @@ To identify potential lead compounds against Trypanothione reductase (PDB ID: 2W
 | PYMOL | Protein visualization images |
 | LIGPLUS | Protein–ligand interaction diagrams |
 | FINAL OUTPUT | Final docking results |
-| 2VSG PROTEIN.pdb | Protein structure |
-| 2VSG PYRX RESULT.xlsx | Binding affinity results |
-| 2VSG.txt | Project notes |
+| 2WOI PROTEIN.pdb | Protein structure |
+| 2WOI PYRX RESULT.xlsx | Binding affinity results |
+| 2WOI.txt | Project notes |
 
 ---
 
