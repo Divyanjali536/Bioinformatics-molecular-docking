@@ -1,114 +1,121 @@
-# Bioinformatics Molecular Docking Portfolio
----
-## About Me
+# Molecular Docking Studies for Drug Discovery
 
-Hi! I'm Nimmakayala Divyanjali, a Bioinformatics graduate passionate about:
+## About
 
--  Structural Bioinformatics
--  Drug Discovery
--  Molecular Docking
--  Computational Biology
--  Bioinformatics Programming
+Hi! I'm **Nimmakayala Divyanjali**, a Bioinformatics graduate with a strong interest in Structural Bioinformatics, Molecular Docking, Drug Discovery, Computational Biology, and Bioinformatics Programming.
 
-This repository contains molecular docking studies performed against disease-related protein targets using computational drug discovery techniques.
+This repository contains molecular docking projects performed against disease-associated protein targets using computational drug discovery approaches. The projects demonstrate protein preparation, ligand screening, molecular docking, binding affinity analysis, and protein–ligand interaction visualization using widely adopted bioinformatics software.
 
 ---
 
-# Repository Contents
+## Repository Contents
 
-| Project | Protein Target | PDB ID | Disease |
-|----------|---------------|--------|----------|
-| Project 01 | Trypanothione Reductase | 2WOI | African Sleeping Sickness |
-| Project 02 | Variant Surface Glycoprotein | 2VSG | African Sleeping Sickness |
-| Project 03 | Cathepsin B | 3HHI | Protozoan Disease |
-| Project 04 | Transferrin Receptor | 6SOY | African Sleeping Sickness |
+| Project | Protein Target | PDB ID | Application |
+|---------|----------------|--------|-------------|
+| Project 01 | Trypanothione Reductase | 2WOI | Drug discovery for African Sleeping Sickness |
+| Project 02 | Variant Surface Glycoprotein | 2VSG | Drug discovery for African Sleeping Sickness |
+| Project 03 | Cathepsin B | 3HHI | Therapeutic target analysis |
+| Project 04 | Transferrin Receptor | 6SOY | Drug discovery for African Sleeping Sickness |
 
 ---
 
-# Software Used
+## Software and Databases
 
 - PyRx
 - AutoDock Vina
 - PyMOL
 - UCSF Chimera
+- Discovery Studio Visualizer
 - LigPlot+
-- chEMBL
+- ChEMBL
 - PubChem
 - Protein Data Bank (PDB)
-- SWISS ADME
+- SwissADME
 
 ---
 
-# Molecular Docking Workflow
+## Molecular Docking Workflow
 
-Protein Selection (PDB)
-        ↓
-Protein Preparation
-        ↓
-Ligand Collection (PubChem)
-        ↓
-Ligand Optimization
-        ↓
-Molecular Docking (PyRx)
-        ↓
-Binding Affinity Analysis
-        ↓
-Protein-Ligand Interaction Analysis
-        ↓
-Visualization (PyMOL / Discovery Studio)
-        ↓
-Lead Molecule Identification
-```
+1. Protein Retrieval from the Protein Data Bank (PDB)
+2. Protein Preparation
+3. Ligand Retrieval from ChEMBL and PubChem
+4. Ligand Preparation and Optimization
+5. Molecular Docking using PyRx (AutoDock Vina)
+6. Binding Affinity Analysis
+7. Protein–Ligand Interaction Analysis
+8. Visualization using PyMOL, Discovery Studio, and LigPlot+
+9. Identification of Potential Lead Molecules
 
 ---
 
-# Skills Demonstrated
+## Skills Demonstrated
 
-✔ Protein Preparation
-
-✔ Ligand Preparation
-
-✔ Molecular Docking
-
-✔ Binding Affinity Analysis
-
-✔ Drug Discovery
-
-✔ Protein-Ligand Interaction
-
-✔ Structural Bioinformatics
-
-✔ Molecular Visualization
+- Molecular Docking
+- Protein Preparation
+- Ligand Preparation
+- Protein–Ligand Interaction Analysis
+- Binding Affinity Analysis
+- Molecular Visualization
+- Structural Bioinformatics
+- Drug Discovery
+- Computational Biology
 
 ---
 
-# Project Structure
+## Repository Structure
 
-```
-Bioinformatics-Molecular-Docking
+```text
+Molecular-Docking-Studies
 │
 ├── Project-01-Trypanothione-Reductase
+│   ├── Protein
+│   ├── Ligands
+│   ├── Docking Results
+│   ├── Images
+│   ├── Report.pdf
+│   └── README.md
+│
 ├── Project-02-Variant-Surface-Glycoprotein
+│   ├── Protein
+│   ├── Ligands
+│   ├── Docking Results
+│   ├── Images
+│   ├── Report.pdf
+│   └── README.md
+│
 ├── Project-03-Cathepsin-B
+│   ├── Protein
+│   ├── Ligands
+│   ├── Docking Results
+│   ├── Images
+│   ├── Report.pdf
+│   └── README.md
+│
 └── Project-04-Transferrin-Receptor
+    ├── Protein
+    ├── Ligands
+    ├── Docking Results
+    ├── Images
+    ├── Report.pdf
+    └── README.md
 ```
 
 ---
 
-#  Objective
+## Objective
 
-The primary objective of these projects is to identify promising lead compounds against disease-associated protein targets using molecular docking and computational drug discovery approaches.
-
----
-
-#  Contact
-
-Nimmakayala Divyanjali
-
-Email: ndivyanjalianju536@gmail.com
-
-
+The objective of these projects is to identify potential lead compounds against disease-associated protein targets through computational molecular docking. These studies involve protein and ligand preparation, docking simulations, interaction analysis, and visualization to evaluate ligand binding affinity and support early-stage drug discovery research.
 
 ---
 
- Thank you for visiting my Molecular Docking Portfolio!
+## Contact
+
+**Nimmakayala Divyanjali**
+
+Email: **ndivyanjalianju536@gmail.com**
+
+GitHub: **https://github.com/Divyanjali536**
+
+---
+
+Thank you for visiting this repository.
