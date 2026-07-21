@@ -1,0 +1,7 @@
+ligplot.hhb output:
+
+   Donor                  Acceptor     Distance
+HIS A  191   ND1     ASP A  115   OD2    2.86
+UNK      1   O8      HIS A  191   O      3.12
+HIS A  191   N       UNK      1   O1     3.22
+UNK      1   O5      ASP A  182   OD2    3.12
